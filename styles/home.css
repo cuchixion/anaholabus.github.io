@@ -1,0 +1,38 @@
+.header {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding-inline: 2rem;
+    justify-content: space-between;
+    background-image: 
+        linear-gradient(to right, #b1dcff, rgb(255,255,255,0.5)),
+        url("../recursos/imagenfondo.jpg");
+}
+
+.header-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.header-info h1 {
+    color: #0e403d;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.header-info h2 {
+    color: #0e403d;
+    font-size: 24px;
+    font-weight: medium;
+}
+
+.header-info div {
+    display: flex;
+    gap: 1rem;
+}
+
+.header-img {
+    width: 50%;
+    object-fit: cover;
+}
